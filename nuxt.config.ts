@@ -6,6 +6,8 @@ export default defineNuxtConfig({
   css: ["~/assets/css/main.css"],
   compatibilityDate: "2024-04-03",
   app: {
+    baseURL: "/ann_valentine/", // Важно: слеш в конце!
+    buildAssetsDir: "/ann_valentine/_nuxt/", // Опционально,
     head: {
       title: "Анечке", // default fallback title
       link: [
@@ -16,5 +18,9 @@ export default defineNuxtConfig({
         },
       ],
     },
+  },
+
+  nitro: {
+    preset: "github_pages", // Специальный пресет для GitHub Pages
   },
 });
